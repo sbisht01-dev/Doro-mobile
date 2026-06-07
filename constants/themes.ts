@@ -16,14 +16,14 @@ export const Theme = {
   // Perfect "Apple-like" bouncy spring fluid configurations for Reanimated
   springs: {
     gentle: {
-      damping: 15,
-      mass: 0.8,
-      stiffness: 120,
+      damping: 40,
+      mass: 0.3,
+      stiffness: 500,
     } as WithSpringConfig,
     bouncy: {
-      damping: 10,
-      mass: 1,
-      stiffness: 100,
+      damping: 20,
+      mass: 0.5,
+      stiffness: 200,
     } as WithSpringConfig,
   }
 };
